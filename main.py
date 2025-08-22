@@ -1,6 +1,6 @@
 import os
 import zipfile
-
+import subprocess
 import requests
 
 from config import settings
@@ -28,7 +28,8 @@ def main():
             print(f"Đã giải nén: {file_name} vào {os.getcwd()}")
     else:
         print("Tải file thất bại:", response.status_code)
-
+    
+    subprocess.Popen([settings.PARENT_APP_EXECUTABLE], cwd=os.getcwd())
 
 if __name__ == "__main__":
     main()
