@@ -5,3 +5,5 @@
 build
 dist
 obfdist
+output
+__pycache__
