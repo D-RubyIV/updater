@@ -8,7 +8,7 @@ from config import settings
 
 
 def main():
-    _output_dir = "output"
+    _output_dir = ""
     skip_files = settings.IGNORE_IF_EXISTS.split(",")
     response = requests.get(settings.UPDATE_DOWNLOAD_URL, stream=True)
     _extract_dir = os.path.join(os.getcwd(), _output_dir)
