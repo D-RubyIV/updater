@@ -1,11 +1,11 @@
 from pydantic_settings import BaseSettings
 
 class Settings(BaseSettings):
-    UPDATE_DOWNLOAD_URL: str = "http://localhost:8080"
+    UPDATER_ZIP_FILE_NAME: str = "umain.zip"
     PARENT_APP_EXECUTABLE: str = "main.exe"
-    IGNORE_IF_EXISTS: str = ""
+    IGNORE_IF_EXISTS: str = "python3.dll,python311.dll"
 
     class Config:
-        env_file = ".env.update"
+        env_file = ".update"
 
 settings = Settings()

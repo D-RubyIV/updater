@@ -1,0 +1,3 @@
+UPDATER_ZIP_FILE_NAME=UStealthTele.zip
+PARENT_APP_EXECUTABLE=StealthTele.exe
+IGNORE_IF_EXISTS=python3.dll,python311.dll
